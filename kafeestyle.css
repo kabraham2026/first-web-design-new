@@ -1,1 +1,14 @@
 body{background-color: lightblue;width: 80%; margin: auto;}
+    h1{color: yellow;
+        text-align:center;
+    font-family: cursive;
+    border-radius:12px;}
+    h1:hover{background-color: brown;
+    font-size: 20px;}
+    .parastyles{font-family: cursive;
+        font-size: 20px;
+    color:blue}
+    h2{color: black;
+        text-align:center;}
+        h2:hover{background-color: yellow;
+        font-size: 20px;}
